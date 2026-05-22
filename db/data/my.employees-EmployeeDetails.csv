@@ -1,0 +1,4 @@
+ID,EmpId,EmpName,EmpSurName,EmpDepartment,EmpLocation,EmpSalary,EmpRole
+1,Emp1001,Vishal,Nayak,IT,Manipal,79000,Developer
+2,Emp1002,Rakesh,Rao,Accounts,Manipal,49000,Finance
+3,Emp1003,Abhishek,S,Medical,Manipal,89000,Doctor
